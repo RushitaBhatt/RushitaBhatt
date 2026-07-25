@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @RushitaBhatt
 - 👀 I’m interested in coding and web development
-- 🌱 I’m currently learning C++, DSA in JAVA, Python for AI/ML
+- 🌱 I’m currently learning C++, DSA , JAVA, Python for AI/ML
 - 📫 email: rushita05bhatt@gmail.com
 - 😄 Pronouns: She/Her
 <!---
