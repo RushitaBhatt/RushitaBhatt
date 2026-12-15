@@ -31,7 +31,6 @@ I'm a Computer Science and Engineering student who enjoys building software, exp
 
 ![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-412991?style=for-the-badge)
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
-![RAG]
 
 ---
 
